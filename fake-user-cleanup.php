@@ -2,7 +2,7 @@
 /**
  * Plugin Name: InterSoccer Fake User Cleanup
  * Description: Fixed cleanup tool with proper validation logic
- * Version: 1.7.25
+ * Version: 1.12.6-rc1
  * Author: Jeremy Lee
  * Update URI: https://plugins.underdogunlimited.com
  */
