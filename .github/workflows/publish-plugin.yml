@@ -40,7 +40,7 @@ jobs:
     name: Publish via shared workflow
     needs: [guard]
     if: always() && (needs.guard.result == 'success' || needs.guard.result == 'skipped')
-    uses: legit-ninja/intersoccer-ci/.github/workflows/publish-plugin.yml@08e2bc21deb89411c4a6be8f198507f103f8690d # intersoccer-ci main (merge of #13 and #14)
+    uses: legit-ninja/intersoccer-ci/.github/workflows/publish-plugin.yml@899d26001cf77d94fd248d69e4de0908d46562e5 # intersoccer-ci main (merge of #13 and #14)
     with:
       plugin_slug: fake-user-cleanup
       bootstrap_php: fake-user-cleanup.php
